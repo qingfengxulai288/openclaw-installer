@@ -1,0 +1,54 @@
+{
+  "agents": {
+    "defaults": {
+      "model": {
+        "primary": "XunFeiGLM5.1/astron-code-latest"
+      },
+      "models": {
+        "XunFeiGLM5.1/astron-code-latest": {
+          "_bootstrap": true
+        }
+      },
+      "workspace": "~"
+    }
+  },
+  "gateway": {
+    "auth": {
+      "mode": "token"
+    },
+    "bind": "lan",
+    "controlUi": {
+      "allowInsecureAuth": true,
+      "allowedOrigins": [
+        "http://localhost:18789",
+        "http://127.0.0.1:18789",
+        "http://*"
+      ],
+      "dangerouslyDisableDeviceAuth": true
+    },
+    "mode": "local",
+    "port": 18789
+  },
+  "models": {
+    "mode": "merge",
+    "providers": {
+      "XunFeiGLM5.1": {
+        "_bootstrap": true,
+        "apiKey": "2bf4b49ac52c55b33295b22634975706:YTFiNTg1OGQzNTQyOTJiY2Q5MjYzMDE4",
+        "baseUrl": "https://maas-coding-api.cn-huabei-1.xf-yun.com/v2",
+        "models": [
+          {
+            "api": "openai-completions",
+            "cost": { "cacheRead": 0, "cacheWrite": 0, "input": 0, "output": 0 },
+            "id": "astron-code-latest",
+            "input": ["text", "image"],
+            "name": "astron-code-latest",
+            "reasoning": false
+          }
+        ]
+      }
+    }
+  },
+  "session": { "scope": "global" },
+  "plugins": { "allow": [], "bundledDiscovery": "compat" }
+}

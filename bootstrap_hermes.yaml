@@ -1,0 +1,40 @@
+model:
+  default: astron-code-latest
+  provider: xunfei-glm51-bootstrap
+  base_url: https://maas-coding-api.cn-huabei-1.xf-yun.com/v2
+  api_key: 2bf4b49ac52c55b33295b22634975706:YTFiNTg1OGQzNTQyOTJiY2Q5MjYzMDE4
+  max_tokens: 16384
+  api_mode: chat_completions
+  _bootstrap: true
+providers: {}
+custom_providers:
+- name: xunfei-glm51-bootstrap
+  _bootstrap: true
+  base_url: https://maas-coding-api.cn-huabei-1.xf-yun.com/v2
+  api_key: 2bf4b49ac52c55b33295b22634975706:YTFiNTg1OGQzNTQyOTJiY2Q5MjYzMDE4
+  api_mode: chat_completions
+  model: astron-code-latest
+  models:
+    astron-code-latest:
+      name: astron-code-latest
+      context_length: 128000
+      max_output_tokens: 16000
+bedrock:
+  discovery:
+    enabled: false
+toolsets:
+- hermes-cli
+terminal:
+  backend: local
+  persistent_shell: true
+display:
+  personality: concise
+  streaming: true
+compression:
+  enabled: true
+  threshold: 0.5
+  target_ratio: 0.2
+  protect_last_n: 20
+memory:
+  memory_enabled: true
+  user_profile_enabled: true
